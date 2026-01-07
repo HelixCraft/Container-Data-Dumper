@@ -16,6 +16,8 @@ This mod **always** outputs item data using the **Data Components** format (intr
 
 This ensures that the output is consistent and future-proof, regardless of which version you are currently using to capture the data.
 
+**Note on Slot Indices:** This mod uses **Storage/NBT indices** (not GUI indices) for slot numbers. This is the correct format for use in commands, datapacks, and NBT data. For more information about the difference between GUI and Storage indices, see the <a href="https://github.com/HelixCraft/Container-Data-Dumper/blob/master/SLOT_INFO.md" target="_blank">Slot Index Documentation</a>.
+
 ### Output Example
 Here is an example of what the copied data looks like (Data Components format):
 ```json
