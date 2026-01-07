@@ -65,3 +65,48 @@ To give yourself a chest containing the dumped data, use the following syntax in
 /give @a chest[container=<PASTE_YOUR_COPIED_DATA_HERE>]
 ```
 
+### This images may also help:
+
+<img width="231" height="218" alt="grafik" src="https://github.com/user-attachments/assets/acdc8ef7-07f3-485b-ae5b-9d229841340d" />
+<br>
+<br>
+<br>
+<img width="633" height="153" alt="grafik" src="https://github.com/user-attachments/assets/bf9147d0-c267-41ce-9071-6085b83b122b" />
+
+> This converts to:
+
+```json
+[
+  {
+    "slot": 0,
+    "item": {
+      "id": "minecraft:netherite_sword",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:unbreaking": 3
+        }
+      }
+    }
+  },
+  {
+    "slot": 1,
+    "item": {
+      "id": "minecraft:netherite_chestplate",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:unbreaking": 3
+        }
+      }
+    }
+  },
+  {
+    "slot": 26,
+    "item": {
+      "id": "minecraft:jungle_log",
+      "count": 64
+    }
+  }
+]
+```
