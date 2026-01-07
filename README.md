@@ -1,4 +1,12 @@
 # Container Data Dumper
+![Environment](https://img.shields.io/badge/Environment-Client-purple)
+[![Java 21](https://img.shields.io/badge/Language-Java%2021-orange)](https://www.oracle.com/java/technologies/downloads/#java21)
+[![Modrinth](https://img.shields.io/badge/Modrinth-Packet--Logger-00AF5C?logo=modrinth)](https://modrinth.com/mod/Container-Data-Dumper)
+<p align="left">
+  <a href="https://modrinth.com/mod/Container-Data-Dumper">
+    <img src="https://github.com/user-attachments/assets/6bc92930-84f9-4eb1-ae1d-8f79775b87c6" width="200" alt="Download on Modrinth">
+  </a>
+</p>
 
 ## Concept
 This mod allows you to easily copy the contents of containers (like Chests, Barrels, Shulker Boxes, etc.) in the form of **Data Components** (SNBT) directly to your clipboard. It adds a convenient "Copy" button to the container UI, making it perfect for developers, technical players, or anyone who needs to extract inventory data.
