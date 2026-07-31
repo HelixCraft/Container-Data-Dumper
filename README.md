@@ -120,3 +120,7 @@ To give yourself a chest containing the dumped data, use the following syntax in
   }
 ]
 ```
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
